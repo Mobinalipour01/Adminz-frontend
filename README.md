@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -19,3 +20,7 @@ If you are developing a production application, we recommend using TypeScript wi
 # Adminz-Dashboard
 Adminz-automations social supporting system 
 >>>>>>> bde5247f6240a312d7a51f5aadd75246df337255
+=======
+# Adminz-frontend
+adminz-automation online platform seller 
+>>>>>>> 5c3a8bd1a3424110894769065d8f9a2e4fd81c3d
